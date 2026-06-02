@@ -1,5 +1,5 @@
 - name: Printing the Hello_World
-  host: local
+  hosts: local
   connection: local
   tasks:
     name: say hello

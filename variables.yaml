@@ -6,10 +6,19 @@
     surname: kumar
   vars_files:
     - akhilvar.yaml
+
   tasks:
+    - name: print the play-level variables
+      debug:
+        msg: "Play vars - {{ name }} {{ surname }}"
+
+    - name: print task-level variables
       vars:
         name: akhil
-        surname: kumartasks
-      - name: print the var value
-        debug:
-          msg: "print the var value {{ name }} {{ surname}}"
+        surname: kumartasks        # task vars override play vars
+      debug:
+        msg: "Task vars - {{ name }} {{ surname }}"
+
+    - name: print the cmd line variables
+      debug:
+        msg: "CMD line vars - {{ name }} {{ surname }}"

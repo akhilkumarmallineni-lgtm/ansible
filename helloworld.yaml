@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   tasks:
-    name: say hello
-    debug:
-      msg: "Hello World"
+    - name: say hello
+      debug:
+        msg: "Hello World"
   

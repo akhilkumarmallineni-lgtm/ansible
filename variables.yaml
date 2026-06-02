@@ -34,3 +34,17 @@
         - akhil
         - kumar
         - varam
+    - name: Datatypes in Ansible
+      vars:
+        name: akhil
+        age: 27
+        hobbies:
+          - coding
+          - music
+          - travel
+        married: true
+        details:
+          city: Bangalore
+          country: India
+      debug:
+        msg: "Name: {{ name }}, Age: {{ age }}, Hobbies: {{ hobbies }}, Married: {{ married }}, City: {{ details.city }}, Country: {{ details.country }}"

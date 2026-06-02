@@ -1,0 +1,8 @@
+- name: Printing the Hello_World
+  host: local
+  connection: local
+  tasks:
+    name: say hello
+    debug:
+      msg: "Hello World"
+  

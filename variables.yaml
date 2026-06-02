@@ -22,3 +22,8 @@
     - name: print the cmd line variables
       debug:
         msg: "CMD line vars - {{ name }} {{ surname }}"
+    
+    - name: checking the conditions
+      debug:
+        msg: "The name is akhil and surname is kumar"
+        when: name == "Akhil" and surname == "kumar"

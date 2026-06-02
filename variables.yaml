@@ -27,3 +27,10 @@
       debug:
         msg: "The name is akhil and surname is kumar"
       when: name == 'akhil' and surname == 'kumar'
+    - name: checkignf loops
+      debug:
+        msg: "The name is {{item}}"
+      loop:
+        - akhil
+        - kumar
+        - varam

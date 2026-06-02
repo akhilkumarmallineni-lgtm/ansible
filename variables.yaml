@@ -1,0 +1,15 @@
+- name: Variables in Ansible
+  hosts: local
+  connection: local
+  vars:
+    name: akhil
+    surname: kumar
+  vars_files:
+    - akhilvar.yaml
+  tasks:
+      vars:
+        name: akhil
+        surname: kumartasks
+      - name: print the var value
+        debug:
+          msg: "print the var value {{ name }} {{ surname}}"

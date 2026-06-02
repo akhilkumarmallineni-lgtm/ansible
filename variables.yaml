@@ -26,4 +26,4 @@
     - name: checking the conditions
       debug:
         msg: "The name is akhil and surname is kumar"
-        when: "name == "Akhil" and surname == "kumar""
+        when: "name == 'akhil' and surname == 'kumar'"
